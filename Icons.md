@@ -1,0 +1,1 @@
+I started using Font Awesome for icons because they had many more than glyph-icon. I added their scripts to all of our pages so you can just search the website and add icons. https://fontawesome.com/icons?d=gallery
