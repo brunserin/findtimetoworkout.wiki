@@ -1,0 +1,1 @@
+# Add information about the friends page here.
